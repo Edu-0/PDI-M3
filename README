@@ -10,4 +10,4 @@ python -m pip install -r requirements.txt
 
 Mantenha `DatasetBraile/` ao lado do notebook. Abra `main.ipynb` no VS Code ou Jupyter, selecione o ambiente e execute as células em ordem. Para a câmera, use um kernel local e defina `USAR_CAMERA = True` na última célula.
 
-No Windows nativo, o TensorFlow roda em CPU. Para usar a RTX 5070 no treino, use WSL2 com [TensorFlow e CUDA](https://www.tensorflow.org/install/pip#windows-wsl2).
+No Windows nativo, o TensorFlow roda em CPU. Para usar a uma GPU própria no treino, use WSL2 com [TensorFlow e CUDA](https://www.tensorflow.org/install/pip#windows-wsl2).
