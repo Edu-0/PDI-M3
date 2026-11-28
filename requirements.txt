@@ -1,0 +1,5 @@
+tensorflow==2.21.0
+numpy>=1.26,<2.5
+opencv-contrib-python>=4.10,<5
+matplotlib>=3.8,<4
+ipykernel>=6
