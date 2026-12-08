@@ -1,0 +1,22 @@
+{
+  "coordenadas": "[x, y, largura, altura] em pixels do original, origem no canto superior esquerdo",
+  "protocolo": "Recortes e rótulos definidos por inspeção visual dos seis pontos, antes de executar o modelo. Sem ajuste de pesos, limiares ou recortes após observar as previsões. Somente letras individuais A-Z entram na acurácia. As fotos completas e as contrações são testes qualitativos fora do escopo.",
+  "amostras": [
+    {"id": "saida_e_1", "fonte": "saida", "recorte": [1200, 1784, 84, 136], "rotulo": "E", "pontos": "15", "tipo": "letra", "observacao": "Primeira letra de EXIT; pontos com brilho e sombra em metal."},
+    {"id": "saida_x", "fonte": "saida", "recorte": [1314, 1784, 84, 136], "rotulo": "X", "pontos": "1346", "tipo": "letra", "observacao": "Segunda letra de EXIT; quatro pontos em relevo."},
+    {"id": "saida_i", "fonte": "saida", "recorte": [1425, 1784, 84, 136], "rotulo": "I", "pontos": "24", "tipo": "letra", "observacao": "Terceira letra de EXIT; reflexão forte no fundo."},
+    {"id": "saida_t_1", "fonte": "saida", "recorte": [1543, 1784, 84, 136], "rotulo": "T", "pontos": "2345", "tipo": "letra", "observacao": "Última letra de EXIT; região de alto brilho."},
+    {"id": "saida_r", "fonte": "saida", "recorte": [1996, 1784, 84, 136], "rotulo": "R", "pontos": "1235", "tipo": "letra", "observacao": "Primeira cela alfabética de ROUTE; após os indicadores de maiúsculas."},
+    {"id": "saida_t_2", "fonte": "saida", "recorte": [2222, 1784, 84, 136], "rotulo": "T", "pontos": "2345", "tipo": "letra", "observacao": "Letra T de ROUTE; relevo sobre fundo metálico."},
+    {"id": "saida_e_2", "fonte": "saida", "recorte": [2334, 1784, 84, 136], "rotulo": "E", "pontos": "15", "tipo": "letra", "observacao": "Última letra de ROUTE; dois pontos em diagonal."},
+    {"id": "escada_a", "fonte": "escada", "recorte": [805, 1772, 32, 49], "rotulo": "A", "pontos": "1", "tipo": "letra", "observacao": "Letra A de STAIRS; um ponto, próximo ao reflexo central."},
+    {"id": "escada_i", "fonte": "escada", "recorte": [845, 1772, 32, 49], "rotulo": "I", "pontos": "24", "tipo": "letra", "observacao": "Letra I de STAIRS; baixo contraste na área mais iluminada."},
+    {"id": "escada_r", "fonte": "escada", "recorte": [891, 1773, 32, 49], "rotulo": "R", "pontos": "1235", "tipo": "letra", "observacao": "Letra R de STAIRS; pontos pequenos na foto original."},
+    {"id": "escada_s", "fonte": "escada", "recorte": [935, 1773, 32, 49], "rotulo": "S", "pontos": "234", "tipo": "letra", "observacao": "Letra S de STAIRS; três pontos em relevo."},
+    {"id": "escada_st", "fonte": "escada", "recorte": [759, 1771, 32, 49], "rotulo": null, "pontos": "34", "tipo": "contracao", "observacao": "Contração ST, não é uma das 26 letras isoladas; excluída da acurácia."},
+    {"id": "saida_ou", "fonte": "saida", "recorte": [2111, 1784, 84, 136], "rotulo": null, "pontos": "1256", "tipo": "contracao", "observacao": "Contração OU de ROUTE; excluída da acurácia."},
+    {"id": "papel_completo", "fonte": "papel", "recorte": null, "rotulo": null, "pontos": null, "tipo": "foto_completa", "observacao": "Papel em relevo, perspectiva, desfoque e dedo cobrindo parte do texto; várias celas, sem rótulo de letra única."},
+    {"id": "escada_completa", "fonte": "escada", "recorte": null, "rotulo": null, "pontos": null, "tipo": "foto_completa", "observacao": "Placa inteira com pictograma e texto; exige localizar e segmentar as celas antes de classificar."},
+    {"id": "saida_completa", "fonte": "saida", "recorte": null, "rotulo": null, "pontos": null, "tipo": "foto_completa", "observacao": "Placa inteira com letras impressas, reflexos e várias celas; sem rótulo de letra única."}
+  ]
+}

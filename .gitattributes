@@ -1,0 +1,3 @@
+*.keras binary
+DatasetExterno/amostras.json text eol=lf
+DatasetExterno/fontes.json text eol=lf

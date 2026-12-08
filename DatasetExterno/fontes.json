@@ -1,0 +1,38 @@
+{
+  "data_obtencao": "2026-12-08",
+  "fontes": [
+    {
+      "id": "papel",
+      "arquivo": "originais/papel_braille.jpg",
+      "titulo": "Braille closeup.jpg",
+      "autor": "Lrcg2012",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Braille_closeup.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Braille_closeup.jpg",
+      "licenca": "CC BY-SA 3.0",
+      "url_licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alteracoes": "Original preservado; usado apenas como teste qualitativo da foto completa."
+    },
+    {
+      "id": "escada",
+      "arquivo": "originais/placa_escada.jpg",
+      "titulo": "Metal stairs sign with braille.JPG",
+      "autor": "© BrokenSphere / Wikimedia Commons",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Metal_stairs_sign_with_braille.JPG",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/b/be/Metal_stairs_sign_with_braille.JPG",
+      "licenca": "CC BY-SA 3.0",
+      "url_licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alteracoes": "Original preservado; recortes retangulares sem retoque, identificados em amostras.json, distribuídos sob CC BY-SA 3.0."
+    },
+    {
+      "id": "saida",
+      "arquivo": "originais/placa_saida.jpg",
+      "titulo": "Exit route sign with braille.JPG",
+      "autor": "© BrokenSphere / Wikimedia Commons",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Exit_route_sign_with_braille.JPG",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Exit_route_sign_with_braille.JPG",
+      "licenca": "CC BY-SA 3.0",
+      "url_licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alteracoes": "Original preservado; recortes retangulares sem retoque, identificados em amostras.json, distribuídos sob CC BY-SA 3.0."
+    }
+  ]
+}
